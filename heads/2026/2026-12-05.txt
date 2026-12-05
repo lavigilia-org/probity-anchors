@@ -1,0 +1,8 @@
+La Vigilia · daily Git heads
+date: 2026-12-05
+written: 2026-12-05T23:00:05+01:00
+previous: sha256 ce24ad63819fcb06759a873fa65e2164f36fcdceaed7fdc3bab5e29510f50fe0 heads/2026/2026-12-04.txt
+
+steering     5b9559cda8e6da2782dfc3eda2e2d9cc0aa0260d
+doctrine     89a81a614e9f7adba4d80e4b8d7882f0cd94b4a0
+situations   60f5e88db52013650db36f782c0e998a948164ea
