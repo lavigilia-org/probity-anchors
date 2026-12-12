@@ -1,0 +1,70 @@
+{
+  "sig": {
+    "version": 2,
+    "uid": "0x97008271b2e0d4fbc644e624cb70e10fc0676c7bf14d8f2bee078be1219b9fd8",
+    "domain": {
+      "name": "EAS Attestation",
+      "version": "0.26",
+      "chainId": "1",
+      "verifyingContract": "0xA1207F3BBa224E2c9c3c6D5aF63D0eb1582Ce587"
+    },
+    "primaryType": "Attest",
+    "message": {
+      "version": 2,
+      "schema": "0xdd51457176f2e712c68098496811576e2ad91e3ff080364e3028d8f99d021249",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "time": "1797112825",
+      "expirationTime": "0",
+      "revocable": false,
+      "refUID": "0xb29d50e0e856b1c693e40d76c082480efd5e11611afcedc142abffa4c34b2985",
+      "data": "0x000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c0df24d285aae60e8010f375db6f0dedc5345167a2317cb9bfd7b738c4d32f43772a0b190102a7ddf371fb64143716766dcb9b429b20ef86bb070beb404e3249e7000000000000000000000000000000000000000000000000000000000000000f6461696c792d6769742d68656164730000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a323032362d31322d313200000000000000000000000000000000000000000000",
+      "salt": "0xcc8023e56d40bfbcd195e943e93aa5793212b39acbbd120ba39fe608595487b0"
+    },
+    "types": {
+      "Attest": [
+        {
+          "name": "version",
+          "type": "uint16"
+        },
+        {
+          "name": "schema",
+          "type": "bytes32"
+        },
+        {
+          "name": "recipient",
+          "type": "address"
+        },
+        {
+          "name": "time",
+          "type": "uint64"
+        },
+        {
+          "name": "expirationTime",
+          "type": "uint64"
+        },
+        {
+          "name": "revocable",
+          "type": "bool"
+        },
+        {
+          "name": "refUID",
+          "type": "bytes32"
+        },
+        {
+          "name": "data",
+          "type": "bytes"
+        },
+        {
+          "name": "salt",
+          "type": "bytes32"
+        }
+      ]
+    },
+    "signature": {
+      "v": 28,
+      "r": "0xede0f489e4147ef8b78e9ffa540c0f0bdae2148bd6451f796d5a9783a520969d",
+      "s": "0x50a8a8cabb1f74a592de0899eeb7b9d607d690ebe3819613a370d746abb4261f"
+    }
+  },
+  "signer": "0xe672E1fCB52ec16271824e5f3F913E758E40A1D6"
+}
