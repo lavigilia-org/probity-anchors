@@ -1,0 +1,8 @@
+La Vigilia · daily Git heads
+date: 2026-12-21
+written: 2026-12-21T23:00:05+01:00
+previous: sha256 33fa8128387ac9f13d8bc03894f5ba3c4299759c2fe0f1e05a03b593851b5d88 heads/2026/2026-12-20.txt
+
+steering     unreachable
+doctrine     d37d560f951c4121ce25bb222b73151ffd1ca9dd
+situations   unreachable
